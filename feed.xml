@@ -3,7 +3,7 @@
 <title>Amazon フィラメント セール（疑似フィード）</title>
 <link>https://www.amazon.co.jp/</link>
 <description>PLA/PETG/TPU/TPE フィラメントのセール品（割引5%以上またはクーポン付き）を mcp-server から定期取得した疑似フィード</description>
-<lastBuildDate>Sat, 28 Nov 2026 23:15:02 -0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:37:08 -0000</lastBuildDate>
 <item>
 <title>【PLA】ELEGOO PLA Plus フィラメント 1.75mm ±0.02mm 1KG 高精度 低反り 低絡み ブラック — ￥1,679 -20%</title>
 <link>https://www.amazon.co.jp/dp/B0BM4KWKPF</link>
@@ -40,13 +40,6 @@
 <description>素材: PETG / 価格: ￥1,880 / 過去価格: ￥2,299（-18%）</description>
 </item>
 <item>
-<title>【TPU】ELEGOO TPU 95A フィラメント 1.75mm ±0.02mm 1KG 高精度 低反り 低絡み ブルー — ￥2,519 -16%</title>
-<link>https://www.amazon.co.jp/dp/B0FDQSLW9T</link>
-<guid isPermaLink="false">B0FDQSLW9T</guid>
-<pubDate>Sat, 28 Nov 2026 23:15:02 -0000</pubDate>
-<description>素材: TPU / 価格: ￥2,519 / 過去価格: ￥2,999（-16%）</description>
-</item>
-<item>
 <title>【TPU】ELEGOO TPU 95A フィラメント 1.75mm ±0.02mm 1KG 高精度 低反り 低絡み ブラック — ￥2,435 -16%</title>
 <link>https://www.amazon.co.jp/dp/B0FDQMX3KF</link>
 <guid isPermaLink="false">B0FDQMX3KF</guid>
@@ -59,13 +52,6 @@
 <guid isPermaLink="false">B0FDQN8FV6</guid>
 <pubDate>Thu, 26 Nov 2026 23:09:42 -0000</pubDate>
 <description>素材: TPU / 価格: ￥2,435 / 過去価格: ￥2,899（-16%）</description>
-</item>
-<item>
-<title>【PLA】GEEETECH 三色シルク PLA フィラメント 1.75mm、3D プリンター用フィラメント 1kg / スプール、シルクブルー・パープル・ブラック — ￥1,692 -15%</title>
-<link>https://www.amazon.co.jp/dp/B0FMK9VGXW</link>
-<guid isPermaLink="false">B0FMK9VGXW</guid>
-<pubDate>Sat, 28 Nov 2026 23:15:02 -0000</pubDate>
-<description>素材: PLA / 価格: ￥1,692 / 過去価格: ￥1,999（-15%）</description>
 </item>
 <item>
 <title>【PETG】ELEGOO PETG 半透明 フィラメント 1.75mm ±0.02mm 1KG 高精度 低反り 低絡み 半透明グレー — ￥1,954 -15%</title>
@@ -82,11 +68,25 @@
 <description>素材: PETG / 価格: ￥1,954 / 過去価格: ￥2,299（-15%）</description>
 </item>
 <item>
+<title>【PETG】Creality PETG フィラメント リフィル 1.75mm 1kg（2.2lbs）スプールなし 詰め替え用 Bambu Lab再利用可能スプール対応 寸法精度±0.03mm 3Dプリンター用、 黒 — ￥1,528 -15%</title>
+<link>https://www.amazon.co.jp/dp/B0HCNGM7ZN</link>
+<guid isPermaLink="false">B0HCNGM7ZN</guid>
+<pubDate>Mon, 16 Nov 2026 14:23:32 -0000</pubDate>
+<description>素材: PETG / 価格: ￥1,528 / 過去価格: ￥1,799（-15%）</description>
+</item>
+<item>
 <title>【PLA】eSUN PLA+ フィラメント 1.75mm 1kg 寸法精度±0.03mm ファイヤーエンジンレッド — ￥1,974 -14%</title>
 <link>https://www.amazon.co.jp/dp/B07RPM2CSN</link>
 <guid isPermaLink="false">B07RPM2CSN</guid>
 <pubDate>Sat, 28 Nov 2026 23:15:02 -0000</pubDate>
 <description>素材: PLA / 価格: ￥1,974 / 過去価格: ￥2,299（-14%）</description>
+</item>
+<item>
+<title>【TPU】GEEETECH フィラメントTPU 3Dプリンター フィラメント TPU 造形材料 寸法精度+/- 0.02 mm 正味量1KG 樹脂材料 1.75mm径 透明 — ￥1,781 -11%</title>
+<link>https://www.amazon.co.jp/dp/B0C9M2KKQH</link>
+<guid isPermaLink="false">B0C9M2KKQH</guid>
+<pubDate>Thu, 26 Nov 2026 23:09:42 -0000</pubDate>
+<description>素材: TPU / 価格: ￥1,781 / 過去価格: ￥1,999（-11%）</description>
 </item>
 <item>
 <title>【PLA】PLA フィラメント 1.75mm 1kg 半透明 クリアカラー NatureWorks社製PLA原料採用 寸法精度±0.03mm 3Dプリンター用（クリアアイスブルー） — ￥2,339 -10%</title>
@@ -103,6 +103,13 @@
 <description>素材: PLA / 価格: ￥1,619 / 過去価格: ￥1,799（-10%）</description>
 </item>
 <item>
+<title>【PLA】GEEETECH フィラメント PLA 1.75mm 3Dプリンター 用フィラメント 1kgスプール PLA 透明 — ￥1,619 -10%</title>
+<link>https://www.amazon.co.jp/dp/B0F1MJN688</link>
+<guid isPermaLink="false">B0F1MJN688</guid>
+<pubDate>Thu, 26 Nov 2026 23:09:42 -0000</pubDate>
+<description>素材: PLA / 価格: ￥1,619 / 過去価格: ￥1,799（-10%）</description>
+</item>
+<item>
 <title>【PLA】OVERTURE Matte PLA 1.75mm 1KG magenta — ￥1,979 -10%</title>
 <link>https://www.amazon.co.jp/dp/B0GKPC1B78</link>
 <guid isPermaLink="false">B0GKPC1B78</guid>
@@ -115,13 +122,6 @@
 <guid isPermaLink="false">B0BPSNR53T</guid>
 <pubDate>Thu, 26 Nov 2026 23:09:42 -0000</pubDate>
 <description>素材: PETG / 価格: ￥2,682 / 過去価格: ￥2,980（-10%）</description>
-</item>
-<item>
-<title>【PETG】OVERTURE PETG フィラメント リフィル 1.75mm 1kg スプールなし(黒) — ￥1,619 -10%</title>
-<link>https://www.amazon.co.jp/dp/B0FNN23XSV</link>
-<guid isPermaLink="false">B0FNN23XSV</guid>
-<pubDate>Sat, 28 Nov 2026 23:15:02 -0000</pubDate>
-<description>素材: PETG / 価格: ￥1,619 / 過去価格: ￥1,799（-10%）</description>
 </item>
 <item>
 <title>【PETG】GEEETECH PETG フィラメント 3D プリンター用造形材料 寸法精度 +/- 0.02mm 正味量 1kg 1.75mm 径 ウォーターブルー — ￥1,619 -10%</title>
