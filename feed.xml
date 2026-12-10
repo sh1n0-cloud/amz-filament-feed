@@ -3,14 +3,7 @@
 <title>Amazon フィラメント セール（疑似フィード）</title>
 <link>https://www.amazon.co.jp/</link>
 <description>PLA/PETG/TPU/TPE フィラメントのセール品（割引5%以上またはクーポン付き）を mcp-server から定期取得した疑似フィード</description>
-<lastBuildDate>Tue, 08 Dec 2026 23:10:47 -0000</lastBuildDate>
-<item>
-<title>【PETG】CC3D 標準 PETG フィラメント ライトグレー 1KG 1.75mm 3Dプリンター FDM 3Dプリント素材 PETG フィラメント グレー 111025 — ￥1,399 -39% クーポンあり</title>
-<link>https://www.amazon.co.jp/dp/B0F6N5RHWQ</link>
-<guid isPermaLink="false">B0F6N5RHWQ</guid>
-<pubDate>Wed, 02 Dec 2026 11:08:47 -0000</pubDate>
-<description>素材: PETG / 価格: ￥1,399 / 過去価格: ￥2,299（-39%） / クーポンあり</description>
-</item>
+<lastBuildDate>Thu, 10 Dec 2026 11:12:47 -0000</lastBuildDate>
 <item>
 <title>【PLA】ANYCUBIC PLAフィラメント 1.75mm 高精度±0.02mm 目詰まりなし 環境保護素材 FDM対応 1kg （透明） — ￥1,899 -24%</title>
 <link>https://www.amazon.co.jp/dp/B0D9YJZVKS</link>
@@ -19,18 +12,25 @@
 <description>素材: PLA / 価格: ￥1,899 / 過去価格: ￥2,499（-24%）</description>
 </item>
 <item>
-<title>【PLA】ANYCUBIC PLAフィラメント 1.75mm 高精度±0.02mm 目詰まりなし 環境保護素材 FDM対応 1kg （ブラック） — ￥1,899 -21%</title>
-<link>https://www.amazon.co.jp/dp/B06XH9YJ8S</link>
-<guid isPermaLink="false">B06XH9YJ8S</guid>
-<pubDate>Tue, 08 Dec 2026 23:10:47 -0000</pubDate>
-<description>素材: PLA / 価格: ￥1,899 / 過去価格: ￥2,399（-21%）</description>
-</item>
-<item>
 <title>【PLA】ELEGOO PLA フィラメント 1.75mm ±0.02mm 1KG 高精度 低反り 低絡み オレンジ — ￥1,607 -19%</title>
 <link>https://www.amazon.co.jp/dp/B0F66RFYPH</link>
 <guid isPermaLink="false">B0F66RFYPH</guid>
 <pubDate>Sat, 28 Nov 2026 23:15:02 -0000</pubDate>
 <description>素材: PLA / 価格: ￥1,607 / 過去価格: ￥1,989（-19%）</description>
+</item>
+<item>
+<title>【PLA】ELEGOO 高速 PLA プラス フィラメント 1.75mm ±0.02mm 1KG 高精度 低反り 低絡み ホワイト — ￥1,777 -19%</title>
+<link>https://www.amazon.co.jp/dp/B0CM5PCN8S</link>
+<guid isPermaLink="false">B0CM5PCN8S</guid>
+<pubDate>Thu, 10 Dec 2026 11:12:47 -0000</pubDate>
+<description>素材: PLA / 価格: ￥1,777 / 過去価格: ￥2,199（-19%）</description>
+</item>
+<item>
+<title>【PLA】ELEGOO マットPLA フィラメント 1.75mm ±0.02mm 1KG 紙製スプール 高精度 低反り 低絡み イエロー — ￥2,019 -19%</title>
+<link>https://www.amazon.co.jp/dp/B0D4QV6TT9</link>
+<guid isPermaLink="false">B0D4QV6TT9</guid>
+<pubDate>Thu, 10 Dec 2026 11:12:47 -0000</pubDate>
+<description>素材: PLA / 価格: ￥2,019 / 過去価格: ￥2,499（-19%）</description>
 </item>
 <item>
 <title>【PLA】PLA+  SoftSilk 3Dプリンター用フィラメント 1.75mm 1kg，シルクホワイト — ￥1,568 -17% クーポンあり</title>
@@ -47,10 +47,10 @@
 <description>素材: PLA / 価格: ￥1,713 / 過去価格: ￥1,899（-10%）</description>
 </item>
 <item>
-<title>【PETG】ELEGOO PETG 半透明 フィラメント 1.75mm ±0.02mm 1KG 高精度 低反り 低絡み 半透明グレー — ￥2,090 -9%</title>
-<link>https://www.amazon.co.jp/dp/B0G148RC37</link>
-<guid isPermaLink="false">B0G148RC37</guid>
-<pubDate>Thu, 26 Nov 2026 23:09:42 -0000</pubDate>
+<title>【PETG】ELEGOO PETG 半透明 フィラメント 1.75mm ±0.02mm 1KG 高精度 低反り 低絡み 半透明グリーン — ￥2,090 -9%</title>
+<link>https://www.amazon.co.jp/dp/B0G14D1LRV</link>
+<guid isPermaLink="false">B0G14D1LRV</guid>
+<pubDate>Sat, 28 Nov 2026 23:15:02 -0000</pubDate>
 <description>素材: PETG / 価格: ￥2,090 / 過去価格: ￥2,299（-9%）</description>
 </item>
 <item>
@@ -68,18 +68,18 @@
 <description>素材: PETG / 価格: ￥1,399 / 過去価格: ￥1,499（-7%）</description>
 </item>
 <item>
+<title>【PETG】CC3D 標準PETGフィラメントスキントーン 1KG 1.75mm 3Dプリンターフィラメント FDM 2.2ポンド 3Dプリント素材 PETGスキンカラー — ￥1,399 -7% クーポンあり</title>
+<link>https://www.amazon.co.jp/dp/B0G4VZTDVP</link>
+<guid isPermaLink="false">B0G4VZTDVP</guid>
+<pubDate>Thu, 10 Dec 2026 11:12:47 -0000</pubDate>
+<description>素材: PETG / 価格: ￥1,399 / 過去価格: ￥1,499（-7%） / クーポンあり</description>
+</item>
+<item>
 <title>【PLA】GEEETECH フィラメント PLA 1.75mm 3Dプリンター 用フィラメント 1kgスプール PLA 透明 — ￥1,699 -6%</title>
 <link>https://www.amazon.co.jp/dp/B0F1MJN688</link>
 <guid isPermaLink="false">B0F1MJN688</guid>
 <pubDate>Thu, 26 Nov 2026 23:09:42 -0000</pubDate>
 <description>素材: PLA / 価格: ￥1,699 / 過去価格: ￥1,799（-6%）</description>
-</item>
-<item>
-<title>【PLA】iBOSSシルク三色黄色、緑、青の光沢のあるPLAフィラメント、1kgシルク3DプリンターPLA PLUSフィラメント1.75mm / -0.02mm、シルクプロはほとんどの3Dプリンターに適合（シルク黄、緑、青） — ￥1,599 -6% クーポンあり</title>
-<link>https://www.amazon.co.jp/dp/B0FQ9WJX4Q</link>
-<guid isPermaLink="false">B0FQ9WJX4Q</guid>
-<pubDate>Mon, 07 Dec 2026 23:13:47 -0000</pubDate>
-<description>素材: PLA / 価格: ￥1,599 / 過去価格: ￥1,699（-6%） / クーポンあり</description>
 </item>
 <item>
 <title>【PLA】GEEETECH フィラメント PLA 3Dプリンター フィラメント正味量1KG シルクゴールド 1.75mm — ￥1,899 -5%</title>
@@ -89,18 +89,25 @@
 <description>素材: PLA / 価格: ￥1,899 / 過去価格: ￥1,999（-5%）</description>
 </item>
 <item>
-<title>【PLA】SUNLU フィラメントPLA+2.0 3Dプリンター用 1.75mm径 1KG 黒色 — ￥1,899 -5%</title>
-<link>https://www.amazon.co.jp/dp/B0F9L4YX7Z</link>
-<guid isPermaLink="false">B0F9L4YX7Z</guid>
-<pubDate>Sun, 22 Nov 2026 23:08:42 -0000</pubDate>
-<description>素材: PLA / 価格: ￥1,899 / 過去価格: ￥1,999（-5%）</description>
-</item>
-<item>
 <title>【PLA】SUNLU フィラメントPLA+2.0 3Dプリンター用 1.75mm径 1KG グレー — ￥1,899 -5%</title>
 <link>https://www.amazon.co.jp/dp/B0F9L6CF4H</link>
 <guid isPermaLink="false">B0F9L6CF4H</guid>
 <pubDate>Mon, 16 Nov 2026 14:23:32 -0000</pubDate>
 <description>素材: PLA / 価格: ￥1,899 / 過去価格: ￥1,999（-5%）</description>
+</item>
+<item>
+<title>【PLA】eSUN PLA PRO ラピッド フィラメント 1.75mm 1kg 高速印刷 寸法精度±0.02mm コールドホワイト — ￥1,756 -5%</title>
+<link>https://www.amazon.co.jp/dp/B0CHDMBGRZ</link>
+<guid isPermaLink="false">B0CHDMBGRZ</guid>
+<pubDate>Thu, 10 Dec 2026 11:12:47 -0000</pubDate>
+<description>素材: PLA / 価格: ￥1,756 / 過去価格: ￥1,849（-5%）</description>
+</item>
+<item>
+<title>【PLA】eSUN 基本的な PLAフィラメント 1.75mm 寸法精度 +/- 0.03mm 1kg ベージュ — ￥2,469 -5%</title>
+<link>https://www.amazon.co.jp/dp/B0F8V19RQN</link>
+<guid isPermaLink="false">B0F8V19RQN</guid>
+<pubDate>Thu, 10 Dec 2026 11:12:47 -0000</pubDate>
+<description>素材: PLA / 価格: ￥2,469 / 過去価格: ￥2,599（-5%）</description>
 </item>
 <item>
 <title>【PETG】GEEETECH PETG フィラメント 3D プリンター用造形材料 寸法精度 +/- 0.02mm 正味量 1kg 1.75mm 径 ウォーターブルー — ￥1,709 -5%</title>
@@ -117,11 +124,11 @@
 <description>素材: PETG / 価格: ￥1,709 / 過去価格: ￥1,799（-5%）</description>
 </item>
 <item>
-<title>【TPU】SUNLU TPU(95A) TPUフィラメント 1.75mm 黒色 — ￥2,659 -5%</title>
-<link>https://www.amazon.co.jp/dp/B0F9NP58C1</link>
-<guid isPermaLink="false">B0F9NP58C1</guid>
-<pubDate>Mon, 16 Nov 2026 14:23:32 -0000</pubDate>
-<description>素材: TPU / 価格: ￥2,659 / 過去価格: ￥2,799（-5%）</description>
+<title>【PETG】IEMAI マット PETG フィラメント 1.75mm スキントーン 1kg、プレミアムマット表面仕上げの3Dプリンター用フィラメント、積層痕が目立たず、ベッドへの密着性が高く、反りが少なく、寸法精度は±0.02mmです — ￥2,884 -5%</title>
+<link>https://www.amazon.co.jp/dp/B0GXTYP17G</link>
+<guid isPermaLink="false">B0GXTYP17G</guid>
+<pubDate>Thu, 10 Dec 2026 11:12:47 -0000</pubDate>
+<description>素材: PETG / 価格: ￥2,884 / 過去価格: ￥3,039（-5%）</description>
 </item>
 <item>
 <title>【TPU】SUNLU TPU(95A) TPUフィラメント 1.75mm 赤色 — ￥2,564 -5%</title>
@@ -138,11 +145,11 @@
 <description>素材: PLA / 価格: ￥2,190 / クーポンあり</description>
 </item>
 <item>
-<title>【PLA】CC3D PLA MAX オレンジ PLA フィラメント 1.75 mm 1KG 3Dプリンタ フィラメント 印刷素材 Pro Plus オレンジ フィラメント 3Dフィラメント Orange — ￥1,899 クーポンあり</title>
-<link>https://www.amazon.co.jp/dp/B07R1SKY5M</link>
-<guid isPermaLink="false">B07R1SKY5M</guid>
-<pubDate>Tue, 08 Dec 2026 23:10:47 -0000</pubDate>
-<description>素材: PLA / 価格: ￥1,899 / クーポンあり</description>
+<title>【PLA】Bambu Lab PLA シルク+ フィラメント 1.75mm ±0.03mm AMS対応 1kg 再利用可能スプール付き チタングレー — ￥3,500 クーポンあり</title>
+<link>https://www.amazon.co.jp/dp/B0DPHH56LM</link>
+<guid isPermaLink="false">B0DPHH56LM</guid>
+<pubDate>Tue, 01 Dec 2026 23:09:27 -0000</pubDate>
+<description>素材: PLA / 価格: ￥3,500 / クーポンあり</description>
 </item>
 <item>
 <title>【PETG】Creality PETG フィラメント リフィル 1.75mm 1kg（2.2lbs）スプールなし 詰め替え用 Bambu Lab再利用可能スプール対応 寸法精度±0.03mm 3Dプリンター用、 黒 — ￥1,799 クーポンあり</title>
@@ -152,6 +159,13 @@
 <description>素材: PETG / 価格: ￥1,799 / クーポンあり</description>
 </item>
 <item>
+<title>【TPU】ELEGOO TPU 95A フィラメント 1.75mm ±0.02mm 1KG 高精度 低反り 低絡み ブラック — ￥2,899 クーポンあり</title>
+<link>https://www.amazon.co.jp/dp/B0FDQMX3KF</link>
+<guid isPermaLink="false">B0FDQMX3KF</guid>
+<pubDate>Sun, 22 Nov 2026 11:12:22 -0000</pubDate>
+<description>素材: TPU / 価格: ￥2,899 / 過去価格: ￥2,699（-0%） / クーポンあり</description>
+</item>
+<item>
 <title>【TPU】kexcelled 3Dプリンター TPUフィラメント 64D 1.75mm径 正味量1KG(2.2LB) 寸法精度+/-0.05mm 柔軟性も耐久性も優れる新型素材 — ￥2,999 クーポンあり</title>
 <link>https://www.amazon.co.jp/dp/B0GC94W8TR</link>
 <guid isPermaLink="false">B0GC94W8TR</guid>
@@ -159,10 +173,10 @@
 <description>素材: TPU / 価格: ￥2,999 / クーポンあり</description>
 </item>
 <item>
-<title>【TPE】eSUN Flexible TPE 3Dプリンターフィラメント TPE 83A 1.75mm径 寸法精度+/-0.05mm、3Dプリンター用FLEX弾性樹脂フィラメント素材 柔軟性も耐久性も優れる 正味量1KG (2.2LBS) スプール造形材料 (ナチュラル) — ￥3,399 クーポンあり</title>
-<link>https://www.amazon.co.jp/dp/B085T8MH2D</link>
-<guid isPermaLink="false">B085T8MH2D</guid>
-<pubDate>Sun, 22 Nov 2026 11:12:22 -0000</pubDate>
-<description>素材: TPE / 価格: ￥3,399 / 過去価格: ￥1,999（-0%） / クーポンあり</description>
+<title>【TPU】TINMORRY TPU 3Dプリンターフィラメント TPUフィラメント 1.75mm 1kg (2.2ポンド)/スプール ホワイト — ￥5,526 クーポンあり</title>
+<link>https://www.amazon.co.jp/dp/B0CC1FTZF6</link>
+<guid isPermaLink="false">B0CC1FTZF6</guid>
+<pubDate>Thu, 10 Dec 2026 11:12:47 -0000</pubDate>
+<description>素材: TPU / 価格: ￥5,526 / 過去価格: ￥2,599（-0%） / クーポンあり</description>
 </item>
 </channel></rss>
